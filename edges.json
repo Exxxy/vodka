@@ -1,0 +1,32 @@
+{
+  "Stock P5400": {
+    "vertical_p999_max": [
+      48.321,
+      64.639
+    ],
+    "horizontal_p999_max": [
+      66.011,
+      75.083
+    ]
+  },
+  "Corrected P5580": {
+    "vertical_p999_max": [
+      26.861,
+      32.083
+    ],
+    "horizontal_p999_max": [
+      69.908,
+      91.25
+    ]
+  },
+  "Xbox Series X 14m47.7s": {
+    "vertical_p999_max": [
+      25.5,
+      29.167
+    ],
+    "horizontal_p999_max": [
+      80.438,
+      97.611
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "upstream": "ad61e45734ef790fe2de3f16e425eb566e48fc2d",
+  "review_branch": "f8136e3fe424ef124c9fca15bb75eb31c9c7c161",
+  "fix_source": "8983fe0f107e2e6a330b7ab9d4ce706f7948da73",
+  "profile_manifest_sha256": "f7c6452e5415ca4b04929e379d8eb1a04a98b5734056748ed9e1ed28ac2c7236",
+  "gpu": "RTX 5080",
+  "host": "Windows",
+  "profile": "Series X",
+  "game_build": "1.0.2.1",
+  "output": "3840x2160",
+  "GI": "default",
+  "volumetrics": "default",
+  "RT": "hardware",
+  "frame_generation": "off",
+  "resolve": "stock TAA2",
+  "stock": {
+    "exe_sha256": "3abb136cd0189dc704231bacc5d16f93d5c88d3b8166d65c60558388cdf1e144",
+    "first_hint": 1831,
+    "last_hint": 9648,
+    "native_bindings": 7818,
+    "prep": "prepared     25753/25985 shaders (19048 cached, 6705 newly translated, 25753 pipelines, 232 skipped)",
+    "direct_capture": 6030,
+    "title_hint_exact": true,
+    "nearby_hints": [
+      5399,
+      5400,
+      5401
+    ],
+    "volumes": {
+      "R8-32": {
+        "input_sha256": "e156562319797e039c6739e90dbcd804e0f96c12aa7fdcfe23b99ce74ca87b8f",
+        "bytes_supplied": 49152,
+        "layout_bytes": 40960,
+        "description": "Desc { dimension: Tex3d, width: 32, height: 32, depth: 32, mips: 6, element_bytes: 1, block: 1, samples: 1, swizzle: Swizzle(5) } block=[16, 16, 16]",
+        "per_mip_offsets_hex": [
+          "0 32 32 32 [16, 16, 16] [2000, 6000]",
+          "1 16 16 16 [16, 16, 16] [1000]",
+          "2 8 8 8 [16, 16, 16] [800]",
+          "3 4 4 4 [16, 16, 16] [300]",
+          "4 2 2 2 [16, 16, 16] [200]",
+          "5 1 1 1 [16, 16, 16] [100]"
+        ]
+      },
+      "BC5-128": {
+        "input_sha256": "b07b8036fd1804313ab07a8290b662a46d40be4680f33367be883183e8c6e668",
+        "bytes_supplied": 2818048,
+        "layout_bytes": 2404352,
+        "description": "Desc { dimension: Tex3d, width: 128, height: 128, depth: 128, mips: 8, element_bytes: 16, block: 4, samples: 1, swizzle: Swizzle(5) } block=[4, 8, 8]",
+        "per_mip_offsets_hex": [
+          "0 32 32 128 [4, 8, 8] [4b000, 6b000, 8b000, ab000, cb000, eb000, 10b000, 12b000, 14b000, 16b000, 18b000, 1ab000, 1cb000, 1eb000, 20b000, 22b000]",
+          "1 16 16 64 [4, 8, 8] [b000, 13000, 1b000, 23000, 2b000, 33000, 3b000, 43000]",
+          "2 8 8 32 [4, 8, 8] [3000, 5000, 7000, 9000]",
+          "3 4 4 16 [4, 8, 8] [1000, 2000]",
+          "4 2 2 8 [4, 8, 8] [800]",
+          "5 1 1 4 [4, 8, 8] [300]",
+          "6 1 1 2 [4, 8, 8] [200]",
+          "7 1 1 1 [4, 8, 8] [100]"
+        ]
+      }
+    },
+    "frames": [
+      {
+        "present": 5400,
+        "reference": "14:47.7",
+        "frame_png_sha256": "c0b50f4fb0eb38bfc0a23d4badfad4788e1ca02deb41375edd677751e5ce6760"
+      },
+      {
+        "present": 6030,
+        "reference": "15:17.5",
+        "frame_png_sha256": "b164a030fbca06d3b864f72041b22437f33371017b6efddb2d8e885e0f1c6405"
+      },
+      {
+        "present": 7830,
+        "reference": "16:34.5",
+        "frame_png_sha256": "f54d5984d87bbc0b2240641275c1cf65c4ddf51eee5e90be0a41a1b750adac53"
+      },
+      {
+        "present": 8820,
+        "reference": "17:08.0",
+        "frame_png_sha256": "797454c272ee432386ef515becc3570a0acc98093fcd45c035fab91494e3246b"
+      }
+    ],
+    "taa2_direct": [
+      "dispatch 240x135x1 [compute b2b1ea29bc3987db]",
+      "b2b1ea29bc3987db Srv s1+16: 3840x2160 f19",
+      "b2b1ea29bc3987db Srv s1+48: 3840x2160 f10"
+    ]
+  },
+  "fixed": {
+    "exe_sha256": "ee546f5cd104d5c07209513fc3acaeb6fe2c443b4442c35be131831ac211bc66",
+    "first_hint": 1801,
+    "last_hint": 9574,
+    "native_bindings": 7774,
+    "prep": "prepared     25753/25985 shaders (25753 cached, 0 newly translated, 25753 pipelines, 232 skipped)",
+    "direct_capture": 6210,
+    "title_hint_exact": false,
+    "nearby_hints": [
+      5579,
+      5581,
+      5581
+    ],
+    "volumes": {
+      "R8-32": {
+        "input_sha256": "e156562319797e039c6739e90dbcd804e0f96c12aa7fdcfe23b99ce74ca87b8f",
+        "bytes_supplied": 49152,
+        "layout_bytes": 49152,
+        "description": "Desc { dimension: Tex3d, width: 32, height: 32, depth: 32, mips: 6, element_bytes: 1, block: 1, samples: 1, swizzle: Swizzle(5) } block=[16, 16, 16]",
+        "per_mip_offsets_hex": [
+          "0 32 32 32 [16, 16, 16] [2000, 8000]",
+          "1 16 16 16 [16, 16, 16] [1000]",
+          "2 8 8 8 [16, 16, 16] [800]",
+          "3 4 4 4 [16, 16, 16] [300]",
+          "4 2 2 2 [16, 16, 16] [200]",
+          "5 1 1 1 [16, 16, 16] [100]"
+        ]
+      },
+      "BC5-128": {
+        "input_sha256": "b07b8036fd1804313ab07a8290b662a46d40be4680f33367be883183e8c6e668",
+        "bytes_supplied": 2818048,
+        "layout_bytes": 2818048,
+        "description": "Desc { dimension: Tex3d, width: 128, height: 128, depth: 128, mips: 8, element_bytes: 16, block: 4, samples: 1, swizzle: Swizzle(5) } block=[4, 8, 8]",
+        "per_mip_offsets_hex": [
+          "0 32 32 128 [4, 8, 8] [b000, 36000, 61000, 8c000, b7000, e2000, 10d000, 138000, 163000, 18e000, 1b9000, 1e4000, 20f000, 23a000, 265000, 290000]",
+          "1 16 16 64 [4, 8, 8] [3000, 2e000, 59000, 84000, af000, da000, 105000, 130000]",
+          "2 8 8 32 [4, 8, 8] [1000, 2c000, 57000, 82000]",
+          "3 4 4 16 [4, 8, 8] [800, 2b800]",
+          "4 2 2 8 [4, 8, 8] [300]",
+          "5 1 1 4 [4, 8, 8] [200]",
+          "6 1 1 2 [4, 8, 8] [100]",
+          "7 1 1 1 [4, 8, 8] [0]"
+        ]
+      }
+    },
+    "frames": [
+      {
+        "present": 5580,
+        "reference": "14:47.7",
+        "frame_png_sha256": "29334580cf7c1fc1e6360f8879c99381e21a44a5d813c514a5558a82550f49a1"
+      },
+      {
+        "present": 6210,
+        "reference": "15:17.5",
+        "frame_png_sha256": "784fc88c400a4cbf2af3741b9a401bb74ea8299da89a7df47152ad3febcc25c3"
+      },
+      {
+        "present": 8010,
+        "reference": "16:34.5",
+        "frame_png_sha256": "6ec4c276a3f075da222b2ec1ee468fbd357abe5a4387e8a14c8d90b6cdc9669c"
+      },
+      {
+        "present": 9000,
+        "reference": "17:08.0",
+        "frame_png_sha256": "050c940e2c3fb8e58d72490c7f84435c090e2082700e0142237d85f358e74aeb"
+      }
+    ],
+    "taa2_direct": [
+      "dispatch 240x135x1 [compute b2b1ea29bc3987db]",
+      "b2b1ea29bc3987db Srv s1+16: 3840x2160 f19",
+      "b2b1ea29bc3987db Srv s1+48: 3840x2160 f10"
+    ]
+  }
+}

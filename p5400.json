@@ -1,0 +1,75 @@
+[
+  {
+    "record_index_zero_based": 5,
+    "name": "CS_CloudMultiScatteringCache_TimeSliced_bc6ea203_Wrapped",
+    "shader": "[compute a64f464c720ebaed]",
+    "slot": "a64f464c720ebaed Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": [
+      "a64f464c720ebaed Uav s1+32: uav texture volume=128x128x8 m1 f42",
+      "a64f464c720ebaed Uav s1+40: uav texture volume=128x128x8 m1 f42",
+      "a64f464c720ebaed Uav s1+48: uav texture volume=128x128x8 m1 f42",
+      "a64f464c720ebaed Uav s1+56: uav texture volume=128x128x8 m1 f42"
+    ]
+  },
+  {
+    "record_index_zero_based": 6,
+    "name": "CS_SkyRadianceCache_6349d88b_Wrapped",
+    "shader": "[compute 9938c251a313fe28]",
+    "slot": "9938c251a313fe28 Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": []
+  },
+  {
+    "record_index_zero_based": 8,
+    "name": "CS_DensityShadowMapCheckerboard_7a7c304b_Wrapped",
+    "shader": "[compute ef05293f6107fc99]",
+    "slot": "ef05293f6107fc99 Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": []
+  },
+  {
+    "record_index_zero_based": 9,
+    "name": "CS_RainMap_1a1fbf57_Wrapped",
+    "shader": "[compute 6336cb3769fc53d7]",
+    "slot": "6336cb3769fc53d7 Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": []
+  },
+  {
+    "record_index_zero_based": 10,
+    "name": "CS_SkyRadianceCache_Camera_Gather_8421f5b6_Wrapped",
+    "shader": "[compute cf7a9d328289d2a8]",
+    "slot": "cf7a9d328289d2a8 Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": []
+  },
+  {
+    "record_index_zero_based": 82,
+    "name": "CS_DensityShadowMapCheckerboard_7a7c304b_Wrapped",
+    "shader": "[compute ef05293f6107fc99]",
+    "slot": "ef05293f6107fc99 Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": []
+  },
+  {
+    "record_index_zero_based": 83,
+    "name": "CS_RainMap_1a1fbf57_Wrapped",
+    "shader": "[compute 6336cb3769fc53d7]",
+    "slot": "6336cb3769fc53d7 Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": []
+  },
+  {
+    "record_index_zero_based": 84,
+    "name": "CS_CloudMultiScatteringCache_TimeSliced_bc6ea203_Wrapped",
+    "shader": "[compute a64f464c720ebaed]",
+    "slot": "a64f464c720ebaed Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": [
+      "a64f464c720ebaed Uav s1+32: uav texture volume=128x128x8 m1 f42",
+      "a64f464c720ebaed Uav s1+40: uav texture volume=128x128x8 m1 f42",
+      "a64f464c720ebaed Uav s1+48: uav texture volume=128x128x8 m1 f42",
+      "a64f464c720ebaed Uav s1+56: uav texture volume=128x128x8 m1 f42"
+    ]
+  },
+  {
+    "record_index_zero_based": 85,
+    "name": "CS_SkyRadianceCache_6349d88b_Wrapped",
+    "shader": "[compute 9938c251a313fe28]",
+    "slot": "9938c251a313fe28 Srv s0+192: placed uav=false dim 4 128x128 f83 layout 0x105",
+    "uav_volumes": []
+  }
+]
